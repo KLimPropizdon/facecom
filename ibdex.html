@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facecom — Маркетинговое агентство полного цикла</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="header-left">
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+    <a href="#" class="logo">face<span>com</span></a>
+  </div>
+  <div class="header-right">
+    <div class="lang-switch">RU</div>
+    <a href="tel:88633220244" class="header-phone">8 (863) 322-02-44</a>
+  </div>
+</header>
+
+<!-- NAV OVERLAY -->
+<div class="nav-overlay" id="navOverlay">
+  <nav class="nav-menu">
+    <a href="#about" onclick="closeNav()">О компании</a>
+    <a href="#services" onclick="closeNav()">Услуги</a>
+    <a href="#clients" onclick="closeNav()">Клиенты</a>
+    <a href="#map-section" onclick="closeNav()">Офисы</a>
+    <a href="#reviews" onclick="closeNav()">Отзывы</a>
+    <a href="#form" onclick="closeNav()">Контакты</a>
+  </nav>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Агентство полного цикла с 2011 года</div>
+    <h1 class="hero-title">
+      <div class="word"><span>Стратегия</span></div>
+    </h1>
+    <div class="hero-services">
+      <div class="hero-service-item" data-service="web">
+        <span class="hero-service-num">01</span>
+        <span class="hero-service-name">Web-разработка</span>
+        <span class="hero-service-arrow">→</span>
+      </div>
+      <div class="hero-service-item" data-service="promo">
+        <span class="hero-service-num">02</span>
+        <span class="hero-service-name">Продвижение</span>
+        <span class="hero-service-arrow">→</span>
+      </div>
+      <div class="hero-service-item" data-service="analytics">
+        <span class="hero-service-num">03</span>
+        <span class="hero-service-name">Анализ</span>
+        <span class="hero-service-arrow">→</span>
+      </div>
+    </div>
+    <div class="hero-buttons">
+      <a href="#services" class="btn btn-primary">Все услуги</a>
+      <a href="#form" class="btn btn-outline">Оставить заявку</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-3d-container" id="hero3d">
+      <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="section-label">О нас</div>
+  <div class="about-grid">
+    <div>
+      <h2 class="about-title fade-up">
+        МАРКЕТИНГОВОЕ АГЕНТСТВО<br>
+        <span class="highlight">FACECOM</span> — КОМПЛЕКСНОЕ<br>
+        ПРОДВИЖЕНИЕ БИЗНЕСА
+      </h2>
+      <p class="about-description fade-up">
+        С 2011 года мы занимаемся разработкой маркетинговой стратегии, комплексным брэндингом, PR и управлением репутацией. УВЕЛИЧИВАЕМ ПРОДАЖИ И ПРИБЫЛЬ КЛИЕНТОВ, применяя полный спектр инструментов digital-маркетинга.
+      </p>
+      <div class="feature-cards">
+        <div class="feature-card fade-up">
+          <div class="feature-icon">🎯</div>
+          <div>
+            <div class="feature-card-title">Стратегический подход</div>
+            <div class="feature-card-text">Разрабатываем маркетинговую стратегию под цели и специфику вашего бизнеса</div>
+          </div>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">⚡</div>
+          <div>
+            <div class="feature-card-title">Полный цикл работ</div>
+            <div class="feature-card-text">От брифинга и аудита до реализации и аналитики — всё под одной крышей</div>
+          </div>
+        </div>
+        <div class="feature-card fade-up">
+          <div class="feature-icon">📈</div>
+          <div>
+            <div class="feature-card-title">Измеримый результат</div>
+            <div class="feature-card-text">KPI и ROI по каждому каналу. Прозрачная отчётность в реальном времени</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="section-label" style="margin-bottom:32px;">Цифры и факты</div>
+      <div class="stats-grid">
+        <div class="stat-card fade-up">
+          <div class="stat-number" data-target="14" data-suffix=" лет">0</div>
+          <div class="stat-label">На рынке</div>
+        </div>
+        <div class="stat-card fade-up">
+          <div class="stat-number" data-target="2" data-suffix=" офиса">0</div>
+          <div class="stat-label">Представительства</div>
+        </div>
+        <div class="stat-card fade-up">
+          <div class="stat-number" data-target="32" data-suffix=" услуги">0</div>
+          <div class="stat-label">Направления работ</div>
+        </div>
+        <div class="stat-card fade-up">
+          <div class="stat-number" data-target="6950" data-suffix="+">0</div>
+          <div class="stat-label">Проектов выполнено</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CLIENTS ===== -->
+<section class="clients" id="clients">
+  <div class="clients-header">
+    <div class="section-label">Клиенты</div>
+    <h2 class="clients-title fade-up">Нам доверяют лидеры рынка</h2>
+  </div>
+  <div class="marquee-wrapper">
+    <div class="marquee-track" id="marqueeTrack">
+      <div class="client-logo">Авангард</div>
+      <div class="client-logo">ЮгСтрой</div>
+      <div class="client-logo">ДонТех</div>
+      <div class="client-logo">Meridian</div>
+      <div class="client-logo">АвтоГрупп</div>
+      <div class="client-logo">СитиМолл</div>
+      <div class="client-logo">ProMedia</div>
+      <div class="client-logo">Альфатрейд</div>
+      <div class="client-logo">НовоДевелоп</div>
+      <div class="client-logo">ЮгАгро</div>
+      <div class="client-logo">Авангард</div>
+      <div class="client-logo">ЮгСтрой</div>
+      <div class="client-logo">ДонТех</div>
+      <div class="client-logo">Meridian</div>
+      <div class="client-logo">АвтоГрупп</div>
+      <div class="client-logo">СитиМолл</div>
+      <div class="client-logo">ProMedia</div>
+      <div class="client-logo">Альфатрейд</div>
+      <div class="client-logo">НовоДевелоп</div>
+      <div class="client-logo">ЮгАгро</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MAP SECTION ===== -->
+<section class="map-section" id="map-section">
+  <div class="map-section-header">
+    <div>
+      <div class="section-label">Где мы работаем</div>
+      <h2 class="map-section-title fade-up">Наши офисы</h2>
+    </div>
+    <div class="map-offices-list">
+      <div class="map-office-tag">
+        <div class="office-pulse"></div>
+        <div>
+          <div style="font-size:0.7rem;color:var(--text-muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:2px;">Главный офис</div>
+          <div>Ростов-на-Дону</div>
+        </div>
+      </div>
+      <div class="map-office-tag">
+        <div class="office-pulse" style="animation-delay:0.5s;"></div>
+        <div>
+          <div style="font-size:0.7rem;color:var(--text-muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:2px;">Офис</div>
+          <div>Москва</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="map-interactive-container">
+    <div class="map-decorline"></div>
+    <div class="map-grid-overlay"></div>
+
+    <!-- SVG Russia Map — Detailed -->
+    <div class="map-svg-wrapper" style="padding: 20px 20px 0; min-height: 360px; position: relative;">
+      <svg class="russia-map-svg" viewBox="60 60 920 380" xmlns="http://www.w3.org/2000/svg" id="russiaMapSvg" style="max-height:360px;">
+        <defs>
+          <radialGradient id="mapGlowGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.15"/>
+            <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+          </radialGradient>
+          <filter id="pinGlow">
+            <feGaussianBlur stdDeviation="3" result="blur"/>
+            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+
+        <!-- ====== RUSSIA BODY — main landmass ====== -->
+        <!-- European Russia & Ural -->
+        <path class="map-region" d="
+          M 150,185 L 155,175 L 162,168 L 170,162 L 178,158 L 186,155
+          L 192,148 L 198,142 L 206,138 L 215,136 L 224,138 L 232,142
+          L 240,140 L 248,136 L 256,133 L 265,130 L 274,128 L 283,126
+          L 292,124 L 300,122 L 308,120 L 318,119 L 328,118 L 338,118
+          L 348,119 L 356,121 L 362,124 L 368,122 L 376,120 L 385,118
+          L 394,117 L 404,116 L 414,116 L 424,117 L 433,119 L 441,122
+          L 448,126 L 454,130 L 459,135 L 463,141 L 465,148 L 464,155
+          L 460,161 L 455,167 L 449,172 L 442,176 L 435,179 L 428,181
+          L 420,182 L 412,182 L 404,181 L 396,178 L 388,175 L 380,173
+          L 372,172 L 364,173 L 357,176 L 350,180 L 344,185 L 338,191
+          L 332,198 L 327,205 L 322,212 L 316,218 L 309,222 L 301,224
+          L 293,225 L 285,223 L 277,220 L 269,216 L 261,212 L 253,208
+          L 244,205 L 235,203 L 226,202 L 218,203 L 210,205 L 203,209
+          L 196,214 L 190,220 L 185,227 L 181,234 L 178,241 L 176,249
+          L 175,257 L 176,265 L 178,272 L 181,278 L 185,283 L 190,287
+          L 196,289 L 202,290 L 208,288 L 213,284 L 217,278 L 220,271
+          L 221,263 L 221,255 L 219,247 L 216,240 L 213,234 L 212,228
+          L 213,223 L 217,219 L 223,217 L 229,217 L 235,219 L 241,223
+          L 247,228 L 252,234 L 255,241 L 256,248 L 254,255 L 251,261
+          L 247,266 L 242,269 L 237,271 L 231,271 L 225,269
+          L 220,271 L 216,275 L 214,280 L 215,286 L 219,291 L 225,295
+          L 232,297 L 240,297 L 248,295 L 255,291 L 261,286 L 265,280
+          L 268,274 L 270,268 L 271,261 L 270,254 L 267,247 L 262,242
+          L 256,237 L 252,234
+          L 270,230 L 280,228 L 290,228 L 299,230 L 307,234 L 314,239
+          L 319,245 L 322,252 L 323,260 L 321,267 L 317,274 L 311,280
+          L 304,284 L 296,287 L 287,288 L 278,286 L 270,282 L 265,280
+          L 274,294 L 280,298 L 287,301 L 295,302 L 303,301 L 311,298
+          L 318,294 L 324,288 L 328,281 L 330,273 L 329,265 L 325,258
+          L 319,252 L 323,260
+          L 336,268 L 342,276 L 345,285 L 344,294 L 340,302 L 333,308
+          L 325,312 L 316,313 L 307,312 L 299,308 L 295,302
+          L 345,285 L 356,285 L 367,284 L 377,282 L 386,278 L 393,273
+          L 399,266 L 402,258 L 402,250 L 399,242 L 393,236 L 386,231
+          L 378,228 L 370,226 L 361,226 L 353,228 L 346,232 L 341,238
+          L 338,245 L 337,252 L 338,259 L 341,265 L 336,268
+          M 190,287 L 186,292 L 183,298 L 182,305 L 184,312 L 189,318
+          L 196,322 L 204,324 L 212,323 L 219,319 L 224,313 L 226,306
+          L 225,299 L 221,293 L 213,290 L 208,288
+          Z"/>
+
+        <!-- Western Siberia -->
+        <path class="map-region" d="
+          M 463,141 L 471,138 L 480,136 L 490,135 L 500,135 L 510,136
+          L 520,138 L 530,141 L 539,145 L 547,150 L 554,156 L 559,163
+          L 562,171 L 562,179 L 559,187 L 554,194 L 547,200 L 540,205
+          L 532,209 L 524,211 L 515,212 L 506,211 L 497,208 L 489,204
+          L 481,199 L 474,193 L 468,186 L 464,178 L 462,170 L 462,162
+          L 464,155 L 465,148 Z"/>
+
+        <!-- Central Siberia -->
+        <path class="map-region" d="
+          M 562,171 L 570,167 L 579,164 L 589,162 L 599,161 L 610,161
+          L 620,162 L 630,165 L 639,169 L 647,174 L 654,180 L 659,187
+          L 661,195 L 661,203 L 658,211 L 653,218 L 646,224 L 638,229
+          L 629,232 L 619,233 L 609,233 L 599,231 L 589,227 L 580,222
+          L 571,216 L 563,209 L 557,201 L 553,193 L 551,185 L 552,177
+          L 554,170 L 559,163 Z"/>
+
+        <!-- Eastern Siberia -->
+        <path class="map-region" d="
+          M 661,195 L 668,191 L 677,188 L 687,186 L 697,185 L 707,185
+          L 717,187 L 727,190 L 736,195 L 744,201 L 750,208 L 754,216
+          L 755,224 L 753,232 L 748,239 L 741,245 L 733,249 L 724,252
+          L 714,253 L 704,252 L 694,249 L 684,245 L 675,240 L 667,233
+          L 661,226 L 657,218 L 655,210 L 655,202 L 658,195 L 661,195 Z"/>
+
+        <!-- Far East Russia -->
+        <path class="map-region" d="
+          M 755,224 L 762,219 L 771,215 L 781,213 L 791,212 L 801,213
+          L 811,215 L 820,219 L 829,224 L 836,230 L 842,237 L 845,245
+          L 845,253 L 842,261 L 837,268 L 830,273 L 822,277 L 813,279
+          L 803,280 L 793,279 L 783,276 L 774,271 L 766,265 L 760,258
+          L 755,250 L 753,242 L 753,234 L 755,226 Z"/>
+
+        <!-- Chukotka / NE -->
+        <path class="map-region" d="
+          M 845,253 L 854,248 L 863,244 L 873,242 L 883,242 L 892,243
+          L 900,247 L 907,252 L 913,259 L 916,267 L 916,275 L 913,283
+          L 907,290 L 899,295 L 890,298 L 880,299 L 870,298 L 861,294
+          L 853,289 L 847,282 L 843,274 L 842,266 L 843,258 Z"/>
+
+        <!-- North Arctic coast line -->
+        <path class="map-region" d="
+          M 150,185 L 160,178 L 170,170 L 178,160 L 186,150 L 194,140
+          L 205,130 L 218,120 L 232,112 L 248,106 L 266,102 L 284,99
+          L 302,97 L 320,96 L 340,96 L 360,97 L 380,99 L 400,102
+          L 420,106 L 440,111 L 460,117 L 480,123 L 500,128 L 520,132
+          L 540,135 L 560,137 L 580,138 L 600,138 L 620,138 L 640,137
+          L 660,136 L 680,134 L 700,131 L 720,127 L 740,123 L 760,117
+          L 780,111 L 800,104 L 820,97 L 840,90 L 860,83 L 880,76
+          L 900,70 L 920,65 L 940,62 L 960,61 L 970,63
+          L 975,75 L 975,90 L 970,105 L 960,118 L 948,130 L 936,140
+          L 922,148 L 907,155 L 891,161 L 874,166 L 857,170 L 839,174
+          L 821,177 L 803,179 L 785,181 L 767,182 L 749,182 L 731,181
+          L 713,179 L 695,177 L 677,174 L 659,170 L 641,166 L 623,162
+          L 605,158 L 587,154 L 569,150 L 551,147 L 533,144 L 515,142
+          L 497,141 L 479,140 L 461,141
+          L 455,136 L 448,131 L 440,127 L 431,124 L 422,122 L 412,121
+          L 402,121 L 392,122 L 382,125 L 372,128 L 362,133 L 352,138
+          L 342,143 L 332,149 L 322,154 L 312,159 L 301,163 L 290,167
+          L 279,170 L 268,173 L 257,175 L 246,176 L 235,177 L 224,177
+          L 213,177 L 202,176 L 191,175 L 180,174 L 170,173 L 160,173
+          L 152,175 Z"/>
+
+        <!-- Kaliningrad (small) -->
+        <path class="map-region" d="M 110,215 L 125,210 L 138,212 L 148,218 L 152,226 L 148,234 L 139,239 L 128,240 L 118,236 L 111,228 Z"/>
+
+        <!-- South Urals connecting -->
+        <path class="map-region" d="
+          M 402,258 L 412,252 L 422,248 L 432,246 L 442,246 L 452,248
+          L 461,252 L 469,258 L 475,265 L 478,273 L 478,282 L 475,290
+          L 470,297 L 463,303 L 455,307 L 446,309 L 436,309 L 427,307
+          L 418,303 L 410,298 L 404,291 L 400,283 L 399,275 L 400,267 Z"/>
+
+        <!-- Kazakhstan border region -->
+        <path class="map-region" d="
+          M 347,310 L 360,308 L 373,308 L 385,310 L 397,314 L 408,319
+          L 417,325 L 424,333 L 428,341 L 428,350 L 424,358 L 417,364
+          L 408,368 L 398,370 L 387,369 L 377,365 L 368,359 L 361,352
+          L 355,344 L 351,335 L 349,326 Z"/>
+
+        <!-- Sakhalin Island -->
+        <path class="map-region" d="M 858,188 L 864,180 L 872,174 L 880,172 L 887,174 L 892,180 L 894,188 L 892,197 L 887,205 L 880,211 L 872,214 L 864,213 L 858,208 L 855,201 L 855,194 Z"/>
+
+        <!-- === SOUTH RUSSIA HIGHLIGHT (Rostov region) === -->
+        <path class="map-region active" id="south-russia" d="
+          M 221,263 L 228,258 L 237,255 L 246,254 L 255,255 L 264,258
+          L 271,263 L 276,269 L 278,276 L 277,283 L 273,289 L 266,294
+          L 258,297 L 249,298 L 240,297 L 231,294 L 223,289 L 217,283
+          L 214,276 L 214,269 Z"/>
+
+        <!-- Moscow region highlight -->
+        <path class="map-region" id="moscow-region" style="fill:rgba(255,107,0,0.07);stroke:rgba(255,107,0,0.2);" d="
+          M 270,215 L 278,212 L 286,211 L 294,212 L 301,215 L 307,220
+          L 310,226 L 310,233 L 306,239 L 300,244 L 292,246 L 284,246
+          L 276,244 L 269,240 L 265,234 L 264,227 L 266,220 Z"/>
+
+        <!-- === OFFICE PINS === -->
+        <!-- Rostov-on-Don ~(248, 276) -->
+        <g class="map-pin-group" id="pin-rostov"
+           data-city="Ростов-на-Дону" data-address="ул. Донская, д. 8" data-role="Главный офис"
+           filter="url(#pinGlow)">
+          <!-- ripple rings -->
+          <circle class="map-pin-ripple" cx="248" cy="276" r="6" stroke-width="1.5"/>
+          <circle class="map-pin-ripple" cx="248" cy="276" r="6" stroke-width="1" style="animation-delay:0.7s"/>
+          <circle class="map-pin-ripple" cx="248" cy="276" r="6" stroke-width="0.5" style="animation-delay:1.4s"/>
+          <!-- glow -->
+          <circle cx="248" cy="276" r="14" fill="rgba(255,107,0,0.12)"/>
+          <circle cx="248" cy="276" r="9" fill="rgba(255,107,0,0.25)"/>
+          <!-- dot -->
+          <circle class="map-pin-dot" cx="248" cy="276" r="5.5"/>
+          <circle fill="rgba(255,255,255,0.9)" cx="246" cy="274" r="1.8"/>
+          <!-- Label pill -->
+          <rect x="260" y="268" width="105" height="18" rx="9" fill="rgba(13,13,13,0.88)" stroke="rgba(255,107,0,0.5)" stroke-width="1"/>
+          <circle cx="270" cy="277" r="3" fill="#FF6B00"/>
+          <text x="298" y="281" text-anchor="middle" fill="#FF6B00" font-size="8.5" font-weight="700" font-family="Manrope,Inter,sans-serif" letter-spacing="0.3">Ростов-на-Дону</text>
+        </g>
+
+        <!-- Moscow ~(287, 228) -->
+        <g class="map-pin-group" id="pin-moscow"
+           data-city="Москва" data-address="Офис продаж" data-role="Представительство"
+           filter="url(#pinGlow)">
+          <circle class="map-pin-ripple" cx="287" cy="228" r="6" stroke-width="1.5" style="animation-delay:1s"/>
+          <circle class="map-pin-ripple" cx="287" cy="228" r="6" stroke-width="1" style="animation-delay:1.7s"/>
+          <circle cx="287" cy="228" r="14" fill="rgba(255,107,0,0.10)"/>
+          <circle cx="287" cy="228" r="9" fill="rgba(255,107,0,0.22)"/>
+          <circle class="map-pin-dot" cx="287" cy="228" r="5.5"/>
+          <circle fill="rgba(255,255,255,0.9)" cx="285" cy="226" r="1.8"/>
+          <!-- Label -->
+          <rect x="298" y="220" width="65" height="18" rx="9" fill="rgba(13,13,13,0.88)" stroke="rgba(255,107,0,0.5)" stroke-width="1"/>
+          <circle cx="308" cy="229" r="3" fill="#FF6B00"/>
+          <text x="330" y="233" text-anchor="middle" fill="#FF6B00" font-size="8.5" font-weight="700" font-family="Manrope,Inter,sans-serif" letter-spacing="0.3">Москва</text>
+        </g>
+
+        <!-- Dashed line Rostov — Moscow -->
+        <path d="M 287,223 Q 268,252 248,271" fill="none" stroke="rgba(255,107,0,0.25)" stroke-width="1.2" stroke-dasharray="5,4">
+          <animate attributeName="stroke-dashoffset" from="0" to="-18" dur="1.2s" repeatCount="indefinite"/>
+        </path>
+
+        <!-- Coverage glow -->
+        <circle cx="248" cy="276" r="45" fill="url(#mapGlowGrad)" opacity="0.6"/>
+        <circle cx="287" cy="228" r="35" fill="url(#mapGlowGrad)" opacity="0.5"/>
+      </svg>
+    </div>
+
+    <!-- Tooltip -->
+    <div class="map-tooltip" id="mapTooltip">
+      <div class="map-tooltip-city" id="tooltipCity"></div>
+      <div class="map-tooltip-name" id="tooltipRole"></div>
+      <div class="map-tooltip-address">
+        <span>📍</span>
+        <span id="tooltipAddress"></span>
+      </div>
+    </div>
+
+    <!-- Stats bar -->
+    <div class="map-stats-bar">
+      <div class="map-stat-item">
+        <div class="map-stat-icon">🏢</div>
+        <div>
+          <div class="map-stat-value">2</div>
+          <div class="map-stat-label">Офиса в России</div>
+        </div>
+      </div>
+      <div class="map-stat-item">
+        <div class="map-stat-icon">📍</div>
+        <div>
+          <div class="map-stat-value">Ростов</div>
+          <div class="map-stat-label">Главный офис</div>
+        </div>
+      </div>
+      <div class="map-stat-item">
+        <div class="map-stat-icon">✈️</div>
+        <div>
+          <div class="map-stat-value">Работаем по всей РФ</div>
+          <div class="map-stat-label" style="white-space:nowrap;">и СНГ онлайн</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+  <div class="services-header">
+    <div>
+      <div class="section-label">Что мы делаем</div>
+      <h2 class="services-title">Наши <span class="accent">услуги</span></h2>
+    </div>
+    <p class="services-desc">32 услуги в 8 направлениях. Кликните на категорию, чтобы узнать подробнее о каждом направлении работы.</p>
+  </div>
+
+  <div class="services-grid" id="servicesGrid">
+
+    <div class="service-category" data-cat="digital">
+      <div class="service-category-inner">
+        <div class="service-cat-header">
+          <div class="service-cat-left">
+            <div class="service-cat-icon">📡</div>
+            <div class="service-cat-info">
+              <div class="service-cat-num">01</div>
+              <div class="service-cat-name">Digital-маркетинг</div>
+              <div class="service-cat-count">7 услуг</div>
+            </div>
+          </div>
+          <div class="service-cat-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="service-cat-body">
+          <div class="service-cat-body-inner">
+            <div class="service-item-list">
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Таргетированная реклама</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Контекстная реклама</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Медийная реклама</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">SEO-продвижение</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Web-аналитика</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Brand Lift</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Аутсорс маркетинга</span><span class="service-item-arrow">→</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-category" data-cat="web">
+      <div class="service-category-inner">
+        <div class="service-cat-header">
+          <div class="service-cat-left">
+            <div class="service-cat-icon">💻</div>
+            <div class="service-cat-info">
+              <div class="service-cat-num">02</div>
+              <div class="service-cat-name">Web-разработка</div>
+              <div class="service-cat-count">4 услуги</div>
+            </div>
+          </div>
+          <div class="service-cat-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="service-cat-body">
+          <div class="service-cat-body-inner">
+            <div class="service-item-list">
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Лендинги / корпоративные сайты</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Автоматизация и нейросети</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Сложная разработка</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Программные продукты / dashboard</span><span class="service-item-arrow">→</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-category" data-cat="branding">
+      <div class="service-category-inner">
+        <div class="service-cat-header">
+          <div class="service-cat-left">
+            <div class="service-cat-icon">✨</div>
+            <div class="service-cat-info">
+              <div class="service-cat-num">03</div>
+              <div class="service-cat-name">Branding</div>
+              <div class="service-cat-count">4 услуги</div>
+            </div>
+          </div>
+          <div class="service-cat-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="service-cat-body">
+          <div class="service-cat-body-inner">
+            <div class="service-item-list">
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Разработка фирменного стиля</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Дизайн</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Разработка названия</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Позиционирование бренда TOV</span><span class="service-item-arrow">→</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-category" data-cat="smm">
+      <div class="service-category-inner">
+        <div class="service-cat-header">
+          <div class="service-cat-left">
+            <div class="service-cat-icon">📱</div>
+            <div class="service-cat-info">
+              <div class="service-cat-num">04</div>
+              <div class="service-cat-name">SMM</div>
+              <div class="service-cat-count">5 услуг</div>
+            </div>
+          </div>
+          <div class="service-cat-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="service-cat-body">
+          <div class="service-cat-body-inner">
+            <div class="service-item-list">
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Таргетированная реклама в SMM</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Influencer Marketing & SMM</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Продвижение личного аккаунта</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Фото и видео контент для SMM</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Продвижение коммерческого аккаунта</span><span class="service-item-arrow">→</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-category" data-cat="reputation">
+      <div class="service-category-inner">
+        <div class="service-cat-header">
+          <div class="service-cat-left">
+            <div class="service-cat-icon">🛡️</div>
+            <div class="service-cat-info">
+              <div class="service-cat-num">05</div>
+              <div class="service-cat-name">Репутация</div>
+              <div class="service-cat-count">4 услуги</div>
+            </div>
+          </div>
+          <div class="service-cat-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="service-cat-body">
+          <div class="service-cat-body-inner">
+            <div class="service-item-list">
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Репутация бренда</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Репутация личного бренда</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Крауд-маркетинг</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Мониторинг инфополя</span><span class="service-item-arrow">→</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-category" data-cat="events">
+      <div class="service-category-inner">
+        <div class="service-cat-header">
+          <div class="service-cat-left">
+            <div class="service-cat-icon">🎪</div>
+            <div class="service-cat-info">
+              <div class="service-cat-num">06</div>
+              <div class="service-cat-name">Event-маркетинг</div>
+              <div class="service-cat-count">4 услуги</div>
+            </div>
+          </div>
+          <div class="service-cat-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="service-cat-body">
+          <div class="service-cat-body-inner">
+            <div class="service-item-list">
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Корпоративные мероприятия</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Торговые мероприятия</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Специальные мероприятия</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Аренда оборудования</span><span class="service-item-arrow">→</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-category" data-cat="pr">
+      <div class="service-category-inner">
+        <div class="service-cat-header">
+          <div class="service-cat-left">
+            <div class="service-cat-icon">📣</div>
+            <div class="service-cat-info">
+              <div class="service-cat-num">07</div>
+              <div class="service-cat-name">PR & Influence</div>
+              <div class="service-cat-count">2 услуги</div>
+            </div>
+          </div>
+          <div class="service-cat-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="service-cat-body">
+          <div class="service-cat-body-inner">
+            <div class="service-item-list">
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Influence Marketing & PR</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">PR — Классический / Взрывной / Вирусный</span><span class="service-item-arrow">→</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="service-category" data-cat="strategy">
+      <div class="service-category-inner">
+        <div class="service-cat-header">
+          <div class="service-cat-left">
+            <div class="service-cat-icon">🧠</div>
+            <div class="service-cat-info">
+              <div class="service-cat-num">08</div>
+              <div class="service-cat-name">Стратегия & Аналитика</div>
+              <div class="service-cat-count">4 услуги</div>
+            </div>
+          </div>
+          <div class="service-cat-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="service-cat-body">
+          <div class="service-cat-body-inner">
+            <div class="service-item-list">
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Бизнес-планирование</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Медиа-планирование</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Аудит маркетинга и коммерции</span><span class="service-item-arrow">→</span></div>
+              <div class="service-item"><span class="service-item-dot"></span><span class="service-item-name">Технико-экономическое обоснование</span><span class="service-item-arrow">→</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== FORM ===== -->
+<section class="form-section" id="form">
+  <div class="form-grid">
+    <div class="form-left">
+      <div class="section-label">Начнём работу</div>
+      <h2 class="form-promo-title">
+        Готовы<br>увеличить<br>ваши <span class="accent">продажи?</span>
+      </h2>
+      <p class="form-promo-desc">Оставьте заявку — мы свяжемся с вами в течение 30 минут и предложим решение под ваш бизнес.</p>
+      <div class="form-guarantees">
+        <div class="form-guarantee"><span class="form-guarantee-icon">✓</span> Бесплатная консультация и аудит</div>
+        <div class="form-guarantee"><span class="form-guarantee-icon">✓</span> Коммерческое предложение за 24 часа</div>
+        <div class="form-guarantee"><span class="form-guarantee-icon">✓</span> Договор с гарантиями результата</div>
+        <div class="form-guarantee"><span class="form-guarantee-icon">✓</span> Прозрачная отчётность каждую неделю</div>
+      </div>
+    </div>
+    <div class="form-right">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field-group" id="fg-name">
+          <label class="field-label" for="inputName">Ваше имя</label>
+          <input class="form-input" type="text" id="inputName" name="name" autocomplete="off"/>
+          <div class="field-error-msg">Пожалуйста, введите ваше имя</div>
+        </div>
+        <div class="field-group" id="fg-phone">
+          <label class="field-label" for="inputPhone">Телефон</label>
+          <input class="form-input" type="tel" id="inputPhone" name="phone" autocomplete="off"/>
+          <div class="field-error-msg">Введите корректный номер телефона</div>
+        </div>
+        <div class="field-group" id="fg-company">
+          <label class="field-label" for="inputCompany">Компания (необязательно)</label>
+          <input class="form-input" type="text" id="inputCompany" name="company" autocomplete="off"/>
+        </div>
+        <div class="field-group textarea-group" id="fg-message">
+          <label class="field-label" for="inputMessage">Расскажите о задаче</label>
+          <textarea class="form-textarea" id="inputMessage" name="message"></textarea>
+        </div>
+        <button type="submit" class="btn-submit"><span>Отправить заявку →</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="reviews" id="reviews">
+  <div class="reviews-header">
+    <div>
+      <div class="section-label">Клиенты о нас</div>
+      <h2 class="reviews-title fade-up">Отзывы</h2>
+    </div>
+    <div class="slider-nav">
+      <button class="slider-btn" id="reviewPrev">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button class="slider-btn" id="reviewNext">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="reviews-track-container">
+    <div class="reviews-track" id="reviewsTrack">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Команда Facecom полностью переработала наш маркетинг. За 4 месяца продажи выросли на 140%. Прозрачная отчётность и реальный результат.»</p>
+        <div class="review-author"><div class="review-avatar">АК</div><div><div class="review-author-name">Александр Ковалёв</div><div class="review-author-company">CEO, АвтоГрупп Юг</div></div></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«SEO-продвижение дало невероятный результат — вышли в топ по 80% ключевых запросов. Органический трафик вырос в 3 раза за полгода.»</p>
+        <div class="review-author"><div class="review-avatar">МП</div><div><div class="review-author-name">Марина Петрова</div><div class="review-author-company">Директор по маркетингу, ЮгСтрой</div></div></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Обратились за разработкой фирменного стиля — получили полноценный брендбук и стратегию позиционирования. Всё чётко, в срок, с результатом.»</p>
+        <div class="review-author"><div class="review-avatar">ДС</div><div><div class="review-author-name">Дмитрий Соколов</div><div class="review-author-company">Основатель, НовоДевелоп</div></div></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Таргетированная реклама в ВКонтакте дала CPL в 4 раза ниже, чем у предыдущего подрядчика. Рекомендую facecom всем коллегам.»</p>
+        <div class="review-author"><div class="review-avatar">ЕВ</div><div><div class="review-author-name">Елена Власова</div><div class="review-author-company">Маркетолог, СитиМолл</div></div></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Корпоративное мероприятие для 500 человек организовали идеально. Всё продумано до мелочей — оборудование, программа, тайминг.»</p>
+        <div class="review-author"><div class="review-avatar">ИН</div><div><div class="review-author-name">Игорь Носков</div><div class="review-author-company">HR-директор, ДонТех</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">face<span>com</span></div>
+      <p class="footer-tagline">Маркетинговое агентство полного цикла. Комплексное продвижение бизнеса с 2011 года.</p>
+      <div class="footer-social">
+        <a class="footer-social-link" href="https://t.me/" target="_blank" title="Telegram">✈️</a>
+        <a class="footer-social-link" href="#" title="ВКонтакте">ВК</a>
+        <a class="footer-social-link" href="mailto:feedback@facecom.ru" title="Email">✉️</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Услуги</div>
+      <div class="footer-links">
+        <a href="#services">Digital-маркетинг</a>
+        <a href="#services">Web-разработка</a>
+        <a href="#services">Branding</a>
+        <a href="#services">SMM</a>
+        <a href="#services">PR & Influence</a>
+        <a href="#services">Event-маркетинг</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Компания</div>
+      <div class="footer-links">
+        <a href="#about">О нас</a>
+        <a href="#clients">Клиенты</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#form">Контакты</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Контакты</div>
+      <div class="footer-contact-item">📞 <a href="tel:88633220244">8 (863) 322-02-44</a></div>
+      <div class="footer-contact-item">✉️ <a href="mailto:feedback@facecom.ru">FEEDBACK@FACECOM.RU</a></div>
+      <div class="footer-contact-item">📍 г. Ростов-на-Дону,<br>ул. Донская, д. 8</div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copyright">© 2011–2025 facecom. Все права защищены.</div>
+    <div style="font-size:0.8rem;opacity:0.6;">Политика конфиденциальности</div>
+  </div>
+</footer>
+
+<!-- Scroll to top -->
+<button class="scroll-top" id="scrollTop" title="Наверх">↑</button>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js"></script>
+</body>
+</html>
